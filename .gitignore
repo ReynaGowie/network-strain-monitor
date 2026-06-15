@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.local
+data/*.pcap
+data/*.pcapng

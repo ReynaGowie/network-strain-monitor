@@ -1,0 +1,6 @@
+port,packet_count
+UDP/53,2
+TCP/443,2
+UDP/53000,1
+TCP/80,1
+UDP/123,1

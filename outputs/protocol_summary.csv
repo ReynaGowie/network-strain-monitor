@@ -1,0 +1,6 @@
+protocol,packet_count
+DNS,3
+TCP,3
+ICMP,1
+ARP,1
+UDP,1

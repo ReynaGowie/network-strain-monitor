@@ -1,0 +1,59 @@
+{
+  "system_strain_index": 63,
+  "risk_level": "Moderate",
+  "primary_drivers": [
+    "High source IP concentration",
+    "Moderate destination concentration",
+    "Repeated TCP SYN attempts",
+    "Repeated DNS queries",
+    "DNS clustering"
+  ],
+  "recommended_next_steps": [
+    "Review whether the highest-volume source host is expected to generate this share of traffic.",
+    "Review connection retry behavior for destinations receiving repeated SYN packets.",
+    "Review repeated DNS lookups for resolver instability, short TTLs, or application retry loops."
+  ],
+  "signals": {
+    "packets_per_second": 1.12,
+    "unique_source_ips": 4,
+    "unique_destination_ips": 5,
+    "source_concentration": {
+      "item": "10.0.0.5",
+      "count": 5,
+      "percent": 62.5
+    },
+    "destination_concentration": {
+      "item": "93.184.216.34",
+      "count": 3,
+      "percent": 37.5
+    },
+    "dns_query_concentration": {
+      "item": "example.com",
+      "count": 2,
+      "percent": 66.67
+    },
+    "protocol_concentration": {
+      "item": "DNS",
+      "count": 3,
+      "percent": 33.33
+    },
+    "port_concentration": {
+      "item": "UDP/53",
+      "count": 2,
+      "percent": 28.57
+    },
+    "repeated_syn_destinations": [
+      {
+        "item": "93.184.216.34",
+        "count": 3
+      }
+    ],
+    "repeated_dns_queries": [
+      {
+        "item": "example.com",
+        "count": 2
+      }
+    ],
+    "unusual_ports": []
+  }
+}
