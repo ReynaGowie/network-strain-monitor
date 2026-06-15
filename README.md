@@ -156,14 +156,6 @@ Run the tests with:
 python -m unittest discover
 ```
 
-## Resume Bullet
-
-**Network Strain Monitor — Python Systems Project**
-
-- Built a Python-based packet analysis tool that parses PCAP files and converts raw network traffic into observability signals, including protocol mix, host concentration, DNS activity, and repeated TCP connection attempts.
-- Developed a System Strain Index to flag traffic patterns associated with concentrated load, repeated DNS lookups, retry behavior, protocol imbalance, and unusual port activity.
-- Generated structured CSV, JSON, and Markdown reports to support network troubleshooting, operational review, and technical communication.
-
 ## Notes
 
 This project supports network traffic analysis, troubleshooting, and educational use. It should only be used with packet captures that are public, synthetic, or collected with permission.
